@@ -18,6 +18,7 @@ Each model notebook ends with its official test result. `models/` holds the CNN 
 
 1. Download `KolektorSDD2.zip` from [ViCoS Laboratory](https://www.vicos.si/resources/kolektorsdd2/) (CC BY-NC-SA 4.0).
 2. Place it at `data/KolektorSDD2.zip`.
-3. Run the notebooks from the repository root. They use NumPy, scikit-learn, OpenCV, Pillow, Matplotlib, PyTorch 2.9.1 and TorchVision 0.24.1.
+3. Install the packages with `pip install -r requirements.txt` (versions the notebooks were run with).
+4. Run the notebooks from the repository root.
 
 Running `04_cnn.ipynb` or `05_resnet18.ipynb` from the top retrains the model and overwrites its checkpoint in `models/`.
